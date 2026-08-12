@@ -170,7 +170,7 @@ function analytics() {
   const a = (C.site || {}).analytics || {};
   if (a.cloudflare) {
     const s = document.createElement('script');
-    s.defer = true;
+    s.type = 'module';   // Cloudflare-ийн одоогийн snippet ийм хэлбэртэй
     s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
     s.setAttribute('data-cf-beacon', JSON.stringify({ token: a.cloudflare }));
     document.head.appendChild(s);

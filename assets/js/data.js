@@ -33,7 +33,7 @@ window.CONFIG = {
        GoatCounter — goatcounter.com дээр бүртгүүлж, сонгосон нэрээ бичнэ
                      (жишээ: "bugat80" → bugat80.goatcounter.com)         */
     analytics: {
-      cloudflare: "",   // ← жишээ: "a1b2c3d4e5f6..."
+      cloudflare: "e607356834964524868b36f6910835cf",
       goatcounter: ""   // ← жишээ: "bugat80"
     },
 
