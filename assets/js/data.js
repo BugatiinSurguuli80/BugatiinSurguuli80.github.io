@@ -24,6 +24,19 @@ window.CONFIG = {
     mediaCredit: "Гэрэл зураг, бичлэг: Miniialtai.mn",
     dedication: "Энэхүү цахим санг Ч.Наранцэцэгийн захиалгаар сургуулийн архивт дурсгав.",
 
+    /* ---------- ЗОЧДЫН ТОО ХЭМЖИХ ----------
+       Аль нэгийг нь бөглөнө (хоёуланг биш). Cookie ашигладаггүй,
+       зөвшөөрлийн цонх шаардахгүй, хувь хүнийг мөрддөггүй.
+
+       Cloudflare Web Analytics — dash.cloudflare.com → Web Analytics
+         → Add a site → "bugatiinsurguuli80.github.io" → токеныг хуулна
+       GoatCounter — goatcounter.com дээр бүртгүүлж, сонгосон нэрээ бичнэ
+                     (жишээ: "bugat80" → bugat80.goatcounter.com)         */
+    analytics: {
+      cloudflare: "",   // ← жишээ: "a1b2c3d4e5f6..."
+      goatcounter: ""   // ← жишээ: "bugat80"
+    },
+
     /* Чанарын тухай мэдэгдэл ба эх файл цуглуулах уриалга.
        contactEmail эсвэл facebook бөглөсөн бол холбоо барих товч гарч ирнэ. */
     contribute: {

@@ -164,6 +164,26 @@ function fillSite() {
 }
 
 /* =========================================================
+   1b. ЗОЧДЫН ТОО — cookie-гүй, хувь хүнийг мөрддөггүй
+   ========================================================= */
+function analytics() {
+  const a = (C.site || {}).analytics || {};
+  if (a.cloudflare) {
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', JSON.stringify({ token: a.cloudflare }));
+    document.head.appendChild(s);
+  } else if (a.goatcounter) {
+    const s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://gc.zgo.at/count.js';
+    s.setAttribute('data-goatcounter', `https://${a.goatcounter}.goatcounter.com/count`);
+    document.head.appendChild(s);
+  }
+}
+
+/* =========================================================
    2. ОДТОЙ ТЭНГЭР (hero арын хэсэг)
    ========================================================= */
 function stars() {
@@ -945,6 +965,7 @@ function demoBanner(html) {
    ========================================================= */
 async function init() {
   fillSite();
+  analytics();
   ui();
   stars();
   statsBlock();
