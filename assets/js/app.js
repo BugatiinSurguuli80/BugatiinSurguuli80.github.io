@@ -208,6 +208,15 @@ function stars() {
    3. UI — nav, theme, reveal, progress
    ========================================================= */
 function ui() {
+  // Үсгийн хэмжээ — сонголт хадгалагдана
+  const applySize = (v) => {
+    document.documentElement.dataset.size = v;
+    localStorage.setItem('size80', v);
+    $$('.fs-ctl button').forEach(b => b.classList.toggle('on', b.dataset.size === v));
+  };
+  applySize(localStorage.getItem('size80') || 'm');
+  $$('.fs-ctl button').forEach(b => b.onclick = () => applySize(b.dataset.size));
+
   // Theme
   const saved = localStorage.getItem('theme80');
   if (saved) document.documentElement.dataset.theme = saved;
